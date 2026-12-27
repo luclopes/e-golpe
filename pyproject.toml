@@ -1,0 +1,4 @@
+# Só para editores e verificadores de tipo acharem os módulos da skill. O projeto não tem dependências.
+[tool.pyright]
+extraPaths = ["skills/e-golpe/scripts", "tests", "tools"]
+pythonVersion = "3.10"
