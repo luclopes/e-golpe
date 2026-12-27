@@ -1,0 +1,21 @@
+name: Defeito
+description: O analisador deu erro, a instalação falhou ou algo está quebrado
+labels: ["defeito"]
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir
+      description: O comando ou o passo a passo. Dados sempre inventados.
+      render: text
+  - type: input
+    id: ambiente
+    attributes:
+      label: Onde
+      placeholder: "ex.: Windows 11, Python 3.12, Claude Code 2.1 / Claude.ai / ChatGPT"

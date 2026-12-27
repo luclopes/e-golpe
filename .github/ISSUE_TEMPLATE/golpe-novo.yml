@@ -1,0 +1,40 @@
+name: Golpe novo
+description: Um golpe que a skill não reconheceu ou analisou errado
+title: "[golpe] "
+labels: ["golpe novo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Troque todos os dados por inventados** antes de colar: nome, telefone, chave Pix, CPF, linha do boleto e endereço do site.
+        Use `exemplo.com.br` e `+5511900000000`.
+  - type: dropdown
+    id: canal
+    attributes:
+      label: Por onde chegou
+      options: [WhatsApp, SMS, Ligação ou áudio, E-mail, Instagram ou Facebook, Site ou anúncio, Outro]
+    validations:
+      required: true
+  - type: textarea
+    id: mensagem
+    attributes:
+      label: A mensagem (com os dados trocados)
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: resposta
+    attributes:
+      label: O que a IA ou o analisador respondeu
+      description: Diga qual IA (Claude, ChatGPT, Gemini…) ou cole a saída do analisar.py.
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que deveria ter respondido
+  - type: checkboxes
+    id: dados
+    attributes:
+      label: Confirmação
+      options:
+        - label: Troquei todos os dados reais por inventados.
+          required: true
