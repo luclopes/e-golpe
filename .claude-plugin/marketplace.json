@@ -1,0 +1,14 @@
+{
+  "name": "e-golpe",
+  "description": "Skills gratuitas em português para não cair em golpe: Pix, boleto, link falso, falso parente e voz clonada.",
+  "owner": {
+    "name": "Lucas Mateus Lopes"
+  },
+  "plugins": [
+    {
+      "name": "e-golpe",
+      "source": "./",
+      "description": "É golpe? Confere mensagem, link, Pix copia e cola e boleto antes de pagar. Inclui a palavra de segurança da família contra voz clonada."
+    }
+  ]
+}

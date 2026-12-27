@@ -1,0 +1,8 @@
+{
+  "name": "e-golpe",
+  "version": "0.1.0",
+  "description": "É golpe? Confere mensagem, link, Pix copia e cola e boleto antes de pagar. Inclui a palavra de segurança da família contra voz clonada.",
+  "author": { "name": "Lucas Mateus Lopes" },
+  "license": "MIT",
+  "keywords": ["golpe", "scam", "pix", "boleto", "seguranca", "pt-br"]
+}
